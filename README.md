@@ -150,7 +150,7 @@ npm run dev
 Open:
 
 ```text
-http://localhost:3000
+http://localhost:3004
 ```
 
 ### 5. Application Routes
