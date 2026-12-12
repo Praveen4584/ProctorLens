@@ -6,6 +6,12 @@
 
 \<p align="center">   \<a href="YOUR_LIVE_DEMO_URL">🚀 Live Demo\</a> •   \<a href="[https://github.com/Praveen4584/ProctorLens](https://github.com/Praveen4584/ProctorLens)">💻 Source Code\</a> •   \<a href="docs/WALKTHROUGH.md">📖 Application Walkthrough\</a> \</p>
 
+## 🎥 Project Demo
+
+Watch the 2-minute video walkthrough to see ProctorLens in action, covering the complete candidate assessment workflow and reviewer dashboard.
+
+▶️ **[Watch ProctorLens Demo Video](https://drive.google.com/file/d/1Bmrzn_3E7q6WXh9yGe53T0eymAQBaZH-/view?usp=sharing)**
+
 ---
 
 ## 📌 Overview
