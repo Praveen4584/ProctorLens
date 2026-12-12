@@ -1,3 +1,4 @@
+import { evaluateSubmission } from "../domain/scoring";
 import { randomUUID } from "node:crypto";
 import { appendEvent, verifyChain } from "../domain/hashChain";
 import { summarizeFlags } from "../domain/flags";
@@ -61,7 +62,10 @@ export function createService({ repo, secret, now }: Deps) {
       if (s.status === "submitted") throw new AppError(409, "already_submitted");
       if (typeof code !== "string" || code.length > MAX_CODE) throw new AppError(400, "invalid_code");
       const t = now();
-      s.status = "submitted"; s.code = code; s.submittedAt = t;
+      s.status = "submitted";
+      s.code = code;
+      s.score = evaluateSubmission(code).score;
+      s.submittedAt = t;
       s.late = judgeSubmission(s.expiresAt, t) === "late";
       await repo.save(s);
       return { status: s.status, late: s.late, submittedAt: t };
